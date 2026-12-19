@@ -1,0 +1,8 @@
+{
+  "name": "voxel-raid-server",
+  "version": "1.0.0",
+  "main": "game-server.js",
+  "scripts": { "start": "node game-server.js" },
+  "dependencies": { "ws": "^8.18.0" },
+  "engines": { "node": ">=20" }
+}
